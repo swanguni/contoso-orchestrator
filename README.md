@@ -1,4 +1,4 @@
-Part of [GPT‑RAG](https://aka.ms/gpt-rag)
+Part of [GPT‑RAG](https://aka.ms/gpt-rag) - Clone
 
 <!-- 
 page_type: sample
