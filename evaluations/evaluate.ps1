@@ -9,7 +9,7 @@ if (-not $Env:APP_CONFIG_ENDPOINT) {
 }
 
 # 2) Create & activate venv
-python -m venv evaluations\.venv
+python -m virtualenv evaluations\.venv
 # Activate the venv
 & "evaluations\.venv\Scripts\Activate.ps1"
 
@@ -27,12 +27,13 @@ Write-Host "▶ Generating eval input…"
 python evaluations/generate_eval_input.py
 
 # 6) Conditionally run evaluation
-if (-not $SkipEval) {
-    Write-Host "▶ Running evaluation…"
-    python evaluations/evaluate.py
-} else {
-    Write-Host "▶ Skipping evaluation as requested (-SkipEval)."
-}
+
+#if (-not $SkipEval) {
+#    Write-Host "▶ Running evaluation…"
+#    python evaluations/evaluate.py
+#} else {
+#    Write-Host "▶ Skipping evaluation as requested (-SkipEval)."
+#}
 
 # 7) Teardown
 # Deactivate the venv

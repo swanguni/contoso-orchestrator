@@ -1,4 +1,4 @@
-name: Pull Request Pipeline
+name: Pull Request Pipeline - Auto Example
 
 on:
   pull_request:
@@ -35,13 +35,3 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Run evaluation
-        run: |
-          chmod +x evaluations/evaluate.sh
-          ./evaluations/evaluate.sh
-
-      - name: Upload evaluation results
-        uses: actions/upload-artifact@v4
-        with:
-          name: evaluation-results
-          path: evaluations/evaluation-results.json

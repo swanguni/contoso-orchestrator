@@ -17,6 +17,8 @@ description: GPT-RAG core is a Retrieval-Augmented Generation pattern running in
 -->
 # GPT-RAG Orchestrator
 
+Adding Automation Test round #1
+
 Part of the [GPT-RAG](https://github.com/Azure/gpt-rag) solution.
 
 The **GPT-RAG Orchestrator** service is an agentic orchestration layer built on Azure AI Foundry Agent Service and the Semantic Kernel framework. It enables agent-based RAG workflows by coordinating multiple specialized agents—each with a defined role—to collaboratively generate accurate, context-aware responses for complex user queries.
