@@ -3,7 +3,7 @@ name: Pull Request Pipeline - Auto Example
 on:
   pull_request:
     branches:
-      - genaiops-workshop
+      - feature_automation_test
 
 jobs:
   evaluations:
