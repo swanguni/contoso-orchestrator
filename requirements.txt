@@ -14,7 +14,7 @@ azure-search-documents==11.7.0b2
 # AI and NLP dependencies
 tiktoken==0.13.0
 regex>=2022.1.18
-openai==2.41.1
+openai==2.50.0
 
 # Async and data dependencies
 aiohttp==3.13.4
